@@ -13,10 +13,10 @@ For the virtual development environment.
 
 1. Download the environment file:
 ```
-$ curl https://gist.githubusercontent.com/nmearl/faf3e8cb4e68e829c6b20272e7fc8408/raw/ee9ec53a139d95260626fbe8a91e57f0be962316/environment.yml
+$ curl -O specviz_dev_environment.yml https://gist.githubusercontent.com/nmearl/faf3e8cb4e68e829c6b20272e7fc8408/raw/ee9ec53a139d95260626fbe8a91e57f0be962316/environment.yml
 ```
 
 2. Create the environment:
 ```
-conda env create -f specviz-dev.yaml
+conda env create -f specviz_dev_environment.yml
 ```
