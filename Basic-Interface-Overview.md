@@ -47,9 +47,12 @@ The `add_data` function will create the `DataItem` object and add it to the mode
 
 # Plotting a `DataItem`
 
-Currently, to plot something programmatically requires that users get an instance of the `PlotWidget`, along with the `QModelIndex` from the proxy model they wish to plot.
+Currently, to plot something programmatically requires that users get an instance of the `PlotWidget`, along with the `QModelIndex` from the proxy model they wish to plot. This will be improved in the future.
 
 ```python
 # Given the `DataItem` they want to plot
-item = 
+item = workspace.proxy_model.item_from_index(0)  # Gets a PlotDataItem
+
+plot_widget = workspace.current_window.plot_widget
+plot_widget.add_plot(item=item)
 ```
