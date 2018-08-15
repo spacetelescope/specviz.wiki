@@ -1,6 +1,6 @@
 # Useful class definitions
 
-## `MainWindow`
+### `MainWindow`
 
 The `MainWindow` in SpecViz is the top level visible widget. It is at this level that the main tool bar actions, menu bar actions, and plugin items are maintained. There can be any number of `MainWindows` per SpecViz application sessions.
 
@@ -8,7 +8,7 @@ The signal `MainWindow.window_activated(QMainWindow)` can be used to listen for 
 
 Creating a `MainWindow` is done at the `Application` level; from an `Application` instance, calling the `add_workspace` method will create a new `MainWindow`. and the currently active `MainWindow` can be retrieved via `Application.current_window`.
 
-## `Workspace`
+### `Workspace`
 
 Internally, the `Workspace` class is a separate widget, but due to the fact that the `MainWindow` and `Workspace` functionality are so intertwined (the latter is the central widget of the former), the `MainWindow` + `Workspace` combination is referred to simply as a workspace. In the future, serialization of the state of the workspace will allow users to store and retrieve their work.
 
@@ -18,19 +18,19 @@ Calling the `add_plot_window` function will create a new `PlotWindow` instance a
 
 The `Workspace` is also where the `QListView` item model view is maintained. **Note** that the model for the `QListView` is always a `QSortFilterProxyModel` provided by the current `PlotWindow`. This proxy model maintains a list of `PlotDataItems` that can be displayed and used on the `PlotWindow`.
 
-## `PlotWindow`
+### `PlotWindow`
 
 The `PlotWindow` is an instance of a `QMdiSubWindow` and maintains the proxy model and references to the currently selected item from the `Workspace`'s `QListView`. It also contains plot tool bar actions, as well as the reference to the `PlotWidget` instance.
 
-## `PlotWidget`
+### `PlotWidget`
 
 This is the plot on which the `PlotDataItem` data is displayed. This class maintains all visible unit conversion behavior for display purposes, including the axis labels. In addition, it contains the functionality for adding and removing ROIs.
 
-## `PlotDataItem`
+### `PlotDataItem`
 
 These items are created only for use with the proxy model, and are never used directly for data manipulation (only for plot display manipulation). Instances of this class are created automatically and always have a reference to the `DataItem` stored in the `QStandardItemModel` instance that contains all the actual data for a particular spectrum.
 
-## `DataItem`
+### `DataItem`
 
 `DataItems` are `QStandardItems` that act as containers for `specutils.Spectrum1D` objects and maintain some associated properties like the data item's name and id.
 
