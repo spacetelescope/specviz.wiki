@@ -1,6 +1,6 @@
-In order to setup a conda environment that will have specviz running based on master two steps will be needed. This will be useful to test PR's merged the same day (don't need to wait for an overnight build).
+In order to setup a conda environment to have `specviz` and `specutils` installed from the master branch follow the instructions below. This will be useful to test PR's merged the same day (don't need to wait for an overnight build).
 
-## One Time Setup
+## One Time Conda Environment Setup
 
 Run the following commands the first time in order to setup the conda environment and to do the initial install of specviz and specutils from their master branches.
 
