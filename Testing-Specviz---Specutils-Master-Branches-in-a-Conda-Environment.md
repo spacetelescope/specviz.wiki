@@ -13,7 +13,7 @@ $ pip install --upgrade git+https://github.com/astropy/specutils
 
 ## Regular Upgrade To Master
 
-To upgrade your conda environment to the current master the following can be run:
+To upgrade your conda environment, created above, to the current master the following can be run:
 
 ```
 $ source activate specviz-master
