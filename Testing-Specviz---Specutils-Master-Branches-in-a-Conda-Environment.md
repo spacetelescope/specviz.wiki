@@ -11,9 +11,9 @@ $ pip install --upgrade git+https://github.com/spacetelescope/specviz
 $ pip install --upgrade git+https://github.com/astropy/specutils 
 ```
 
-## Regular Upgrade To Master
+## Regular Upgrade To Conda Environment
 
-To upgrade your conda environment, created above, to the current master the following can be run:
+To upgrade your conda environment, created above, to remain current with `specviz` and `specutils` master, the following can be run:
 
 ```
 $ source activate specviz-master
@@ -21,4 +21,4 @@ $ pip install --upgrade git+https://github.com/spacetelescope/specviz
 $ pip install --upgrade git+https://github.com/astropy/specutils 
 ```
 
-Now you can run `specviz` and it will be based on GitHub master from specviz and specutils.
+Now you can run `specviz` and it will be based on GitHub master from `specviz` and `specutils`.
