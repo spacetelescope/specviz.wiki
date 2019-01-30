@@ -34,3 +34,10 @@ for example to install the `linelabels_documentation` branch from `ibsuko`'s rep
 ```
 $ pip install --upgrade git+https://github.com/ibusko/specviz@linelabels_documentation
 ```
+
+To find the branch information go to the PR and look for the line that is like:
+```
+ibusko wants to merge 27 commits into spacetelescope:master from ibusko:linelabels_documentation
+```
+
+It is the last part of this that is needed as that shows the github user and the branch name.
