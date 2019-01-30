@@ -22,3 +22,15 @@ $ pip install --upgrade git+https://github.com/astropy/specutils
 ```
 
 Now you can run `specviz` and it will be based on GitHub master from `specviz` and `specutils`.
+
+## Install Specviz From a Branch
+
+To install `specviz` from a branch that is not master one can do:
+```
+$ pip install --upgrade git+https://github.com/<github_user>/specviz@<branch_name>
+```
+
+for example to install the `linelabels_documentation` branch from `ibsuko`'s repo one can do:
+```
+$ pip install --upgrade git+https://github.com/ibusko/specviz@linelabels_documentation
+```
